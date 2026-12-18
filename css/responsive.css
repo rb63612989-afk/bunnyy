@@ -1,0 +1,14 @@
+@media(max-width:800px){
+  .chapter-nav{left:8px}.top-controls{right:8px}.round-control{width:40px;height:40px}
+  .opening-teddy{opacity:.45;right:-35px;bottom:-20px}.chapter-copy{margin-top:-20px}
+  .heart-grid{grid-template-columns:repeat(2,minmax(120px,1fr));gap:10px}.reason-card{min-height:125px}
+  .recipe-ingredients{max-width:520px}
+  .body{transform:scale(.85);transform-origin:top}
+}
+@media(max-width:520px){
+  .chapter{padding:70px 14px 45px}.chapter-nav{display:none}.top-controls{top:8px}
+  .button-row{gap:8px}.primary,.secondary,.forgive-options button{padding:13px 15px;font-size:.88rem}
+  h1{font-size:3.2rem}h2{font-size:2.35rem}
+  .forgive-options{flex-direction:column}.forgive-options button{width:100%}
+  .bigger-teddy{font-size:7rem}.hug-teddy{font-size:6.5rem}
+}

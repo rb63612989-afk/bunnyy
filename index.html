@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffd6e5">
+  <title>A Little World of Sorry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@600;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./css/animations.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body class="friend-theme">
+  <div id="loading" class="loading" role="status" aria-live="polite">
+    <div class="mini-teddy">🧸</div>
+    <p>Making a tiny apology world...</p>
+  </div>
+
+  <div class="floating-decor" aria-hidden="true"></div>
+  <button id="secretHeart" class="secret-heart" aria-label="Open secret heart">♥</button>
+  <div class="top-controls">
+    <button id="randomLove" class="round-control" title="Random sweet message">💌</button>
+    <button id="musicToggle" class="round-control" title="Play the soft melody" aria-label="Play soft melody">♫</button>
+  </div>
+
+  <nav class="chapter-nav" aria-label="Story chapters">
+    <button class="nav-dot active" data-go="1" aria-label="Chapter 1">1</button>
+  </nav>
+
+  <main id="story">
+    <section class="chapter active" id="chapter-1" data-chapter="1">
+      <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+      <div class="opening-teddy teddy sleeping" role="img" aria-label="Sleeping pink teddy">
+        <div class="ear left"></div><div class="ear right"></div><div class="head"><span class="eye left"></span><span class="eye right"></span><span class="muzzle">•ᴗ•</span></div>
+        <div class="body"><span class="paw left"></span><span class="paw right"></span></div>
+      </div>
+      <div class="chapter-copy">
+        <p class="eyebrow">CHAPTER ONE</p>
+        <h1>HEYYYY YOUUU!!</h1>
+        <p>Umm... so I made something for you.<br>But before you say anything, please don't close this website. 🥺</p>
+        <div class="button-row">
+          <button class="primary" data-action="accept">Okayyy, show me! 💗</button>
+          <button class="secondary" data-action="angry">I'm still angry. 😒</button>
+        </div>
+        <p id="angryResponse" class="reaction" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter-2" data-chapter="2">
+      <div class="chapter-copy">
+        <p class="eyebrow">CHAPTER TWO</p>
+        <h2>The Sorry Teddy 🧸</h2>
+        <p>Okay, I know I've been a little difficult, but I genuinely want to make things right.</p>
+        <button id="sorryTeddy" class="teddy-button" aria-label="Surprise the teddy">
+          <span class="speech-board">I'M SOWWWYYYY!</span>
+          <span class="bigger-teddy teddy" aria-hidden="true">🧸</span>
+        </button>
+        <button class="primary" id="kissTeddy">Teddy needs a tiny pep talk 💗</button>
+        <p id="teddyReaction" class="reaction" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter-3" data-chapter="3">
+      <div class="chapter-copy wide">
+        <p class="eyebrow">CHAPTER THREE</p>
+        <h2>5 Little Things I Adore About You 💕</h2>
+        <div id="reasonGrid" class="heart-grid"></div>
+        <p id="reasonUnlock" class="unlock" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter-4" data-chapter="4">
+      <div class="chapter-copy">
+        <p class="eyebrow">CHAPTER FOUR</p>
+        <h2>Our Friendship Recipe 🥣</h2>
+        <p>Pick any three ingredients for our very specific kind of magic.</p>
+        <div id="recipeIngredients" class="recipe-ingredients"></div>
+        <p id="recipeResult" class="reaction" aria-live="polite">Choose three little ingredients to mix.</p>
+        <button id="recipeReset" class="secondary" type="button" hidden>Mix another batch 🥄</button>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter-5" data-chapter="5">
+      <div class="chapter-copy">
+        <p class="eyebrow">CHAPTER FIVE</p>
+        <h2>I LOVEEE YOUUU PSYCHOOO! 💗</h2>
+        <p>Official bestie certificate, issued with absolutely no qualifications.</p>
+        <button id="bestieBadge" class="badge-button" aria-expanded="false">REVEAL YOUR CERTIFICATE 🎀</button>
+        <div id="badgeReveal" class="bestie-badge" aria-live="polite">
+          <span>✦ CERTIFIED BESTIE ✦</span>
+          <p>To my favourite lovable psycho: thank you for being my person, my giggle buddy, and the keeper of all my random thoughts.</p>
+          <strong>I LOVEEE YOUUU PSYCHOOO! 💗</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter-6" data-chapter="6">
+      <div class="chapter-copy">
+        <p class="eyebrow">CHAPTER SIX</p>
+        <div class="forgive-teddy teddy">🧸</div>
+        <h2>SOOO... ARE YOU STILL ANGRY?</h2>
+        <div class="button-row forgive-options">
+          <button data-forgive="yes">YES 😒</button>
+          <button data-forgive="little">A LITTLE BIT 🥺</button>
+          <button data-forgive="no">NOOO 💗</button>
+        </div>
+        <p id="forgiveResponse" class="reaction" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter-7" data-chapter="7">
+      <div class="chapter-copy">
+        <p class="eyebrow">CHAPTER SEVEN</p>
+        <h2>YOU DESERVE A BIG HUG 🫂</h2>
+        <button id="hugButton" class="hug-button" type="button" aria-label="Press and hold for three seconds to receive a hug"><span id="hugProgress" class="hug-progress"></span><span class="hug-teddy teddy">🧸</span><span id="hugLabel">PRESS AND HOLD FOR 3 SECONDS</span></button>
+        <div id="hugPhotoWrap" class="hug-photo-wrap" hidden>
+          <img class="hug-photo" src="./assets/virtual-hug.png" alt="A sweet cat making a heart shape with its paws">
+        </div>
+        <p id="hugResponse" class="reaction" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter-8" data-chapter="8">
+      <div class="chapter-copy final-copy">
+        <p class="eyebrow">CHAPTER EIGHT</p>
+        <h2>ONE LAST SURPRISE FOR YOU</h2>
+        <button id="giftBox" class="gift-box" aria-label="Open final gift"><span class="lid"></span><span class="box">🎁</span></button>
+        <div id="finalSurprise" class="final-surprise" aria-live="polite">
+          <p>Just remember...</p>
+          <p>I might annoy you, make mistakes and sometimes be a little difficult, but I genuinely care about you.</p>
+          <h1>I LOVEEE YOUUU PSYCHOOO! 💗</h1>
+          <p>Thank you for being my favourite human.</p>
+        </div>
+        <div class="button-row">
+          <button id="sendAnotherHug" class="primary">SEND ME ANOTHER HUG 🫂</button>
+          <button id="replayStory" class="secondary">REPLAY OUR LITTLE STORY 💕</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="loveToast" class="love-toast" role="status" aria-live="polite"></div>
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/interactions.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
