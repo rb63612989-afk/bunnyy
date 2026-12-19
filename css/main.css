@@ -28,6 +28,9 @@ h2{font-size:clamp(2.2rem,6vw,4.6rem);line-height:.95;color:var(--deep)}
 .chapter-nav{position:fixed;z-index:19;left:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:5px}
 .nav-dot{width:28px;height:28px;border-radius:50%;border:2px solid #fff;background:rgba(255,208,223,.9);color:var(--deep);font-size:.72rem;font-weight:800;cursor:pointer}
 .nav-dot.active{background:var(--deep);color:white;transform:scale(1.15)}
+.mobile-page-controls{display:none}
+.page-control{min-height:44px;padding:10px 16px;border:2px solid white;border-radius:999px;background:var(--deep);color:white;font:800 .95rem "Nunito",sans-serif;box-shadow:0 5px 16px rgba(93,63,102,.2);cursor:pointer}
+.page-control:disabled{opacity:.55;cursor:default}
 .floating-decor{position:fixed;z-index:0;inset:0;pointer-events:none;overflow:hidden}
 .float-heart{position:absolute;bottom:-30px;color:var(--pink);font-size:18px;animation:floatUp linear forwards;opacity:.7}
 .secret-heart{position:fixed;z-index:18;right:14px;bottom:20px;width:18px;height:18px;padding:0;border:0;background:transparent;color:rgba(185,77,120,.28);font-size:15px;cursor:pointer;transition:transform .2s,color .2s}.secret-heart:hover,.secret-heart:focus-visible{color:var(--deep);transform:scale(1.5)}

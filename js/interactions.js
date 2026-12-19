@@ -36,6 +36,8 @@ window.FriendInteractions = (() => {
     $$(".chapter").forEach(ch=>ch.classList.toggle("active",Number(ch.dataset.chapter)==number));
     $$(".nav-dot").forEach(dot=>dot.classList.toggle("active",Number(dot.dataset.go)==number));
     state.current=number;
+    $("#previousChapter").disabled=number===1;
+    $("#nextChapter").textContent=number===$$(".chapter").length?"Back to start ↺":"Next chapter →";
     document.querySelector("#story").scrollIntoView({block:"start"});
   }
 
@@ -105,6 +107,9 @@ window.FriendInteractions = (() => {
       $(".chapter-nav").appendChild(dot);
     }
     initNavigation(); initReasons(); initRecipe();
+    $("#previousChapter").addEventListener("click",()=>goTo(state.current-1));
+    $("#nextChapter").addEventListener("click",()=>goTo(state.current===$$(".chapter").length?1:state.current+1));
+    goTo(1);
   }
   return {init,goTo,confetti,popHearts,state};
 })();
